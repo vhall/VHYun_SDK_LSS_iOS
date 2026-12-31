@@ -55,6 +55,14 @@
  */
 - (VHCaptureStatus) getStatus;
 
+
+/**
+*
+* 设置摄像头角度
+* @param rotation 0 90 180 270
+*/
+- (void)setRenderRotation:(CGFloat)rotation;
+
 /**
  *  释放采集器资源
  */

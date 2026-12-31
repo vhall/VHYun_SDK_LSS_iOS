@@ -199,6 +199,13 @@ typedef NS_ENUM(NSInteger, VHPublishStreamStatus) { //流状态
 - (void)setVolumeAmplificateSize:(float)size;
 
 /**
+*
+* 设置摄像头角度
+* @param rotation 0 90 180 270
+*/
+- (void)setRenderRotation:(CGFloat)rotation;
+
+/**
  *  曝光档数  < 0 会变暗   >0会变亮  类似于iPhone相机手动对焦后左侧弹出的调光按钮。0为默认没有补偿  ((注意每次调用对焦方法都会重置为0)
  */
 - (void)setExposureTargetBias:(float)bias;

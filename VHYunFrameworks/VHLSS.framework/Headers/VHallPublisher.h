@@ -145,6 +145,13 @@ typedef NS_ENUM(NSInteger, VHStreamStatus) {
 - (BOOL)zoomCamera:(CGFloat)zoomSize;
 
 /**
+*
+* 设置摄像头角度
+* @param rotation 0 90 180 270
+*/
+- (void)setRenderRotation:(CGFloat)rotation;
+
+/**
  *  镜像摄像头
  *  @param mirror YES:镜像 NO:不镜像
  */

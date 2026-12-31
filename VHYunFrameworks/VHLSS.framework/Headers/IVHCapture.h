@@ -144,6 +144,14 @@ typedef void(^OnErrorBlock)(NSDictionary* errorInfo);
 /// 静视
 /// @param mute 是否静视,给黑屏
 - (void)setCameraMute:(BOOL)mute;
+
+/**
+*
+* 设置摄像头角度
+* @param rotation 0 90 180 270
+*/
+- (void)setRenderRotation:(CGFloat)rotation;
+
 @end
 
 @protocol IVHAudioCapture <NSObject,IVHCapture>

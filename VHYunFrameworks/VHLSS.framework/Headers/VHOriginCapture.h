@@ -85,6 +85,12 @@
  */
 - (BOOL)switchCamera:(AVCaptureDevicePosition)captureDevicePosition;//切换前后摄像头
 - (BOOL)zoomCamera:(CGFloat)zoomSize;   // 缩放摄像头
+/**
+*
+* 设置摄像头角度
+* @param rotation 0 90 180 270
+*/
+- (void)setRenderRotation:(CGFloat)rotation;
 - (BOOL)focusCameraAtAdjustedPoint:(CGPoint)point focusMode:(AVCaptureFocusMode)focusMode;//手动对焦 对焦完成后变为自动对焦
 - (BOOL)torchMode:(AVCaptureTorchMode)captureTorchMode;//前置摄像头无效
 /// 镜像摄像头
